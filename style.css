@@ -162,6 +162,10 @@ nav {
   animation: fadeInUp 1.4s ease;
 }
 
+.cta-btn .fa-discord {
+  vertical-align: middle;
+}
+
 .cta-btn:hover {
   transform: translateY(-4px);
   box-shadow: 0 15px 30px rgba(91, 75, 138, 0.3);
